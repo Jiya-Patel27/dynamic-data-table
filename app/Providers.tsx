@@ -24,16 +24,3 @@ export default function Providers({ children }: { children: React.ReactNode }) {
     </CacheProvider>
   );
 }
-
-
-
-
-
-// import React from "react";
-// import { Provider } from "react-redux";
-// import { store } from "../store";
-
-// // Add any other client-only providers here (MUI ThemeProvider, etc.)
-// export default function Providers({ children }: { children: React.ReactNode }) {
-//   return <Provider store={store}>{children}</Provider>;
-// }
