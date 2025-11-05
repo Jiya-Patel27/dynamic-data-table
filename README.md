@@ -5,6 +5,9 @@ This project demonstrates strong proficiency in **state management**, **UI compo
 
 ---
 
+## Live Demo : [Dynamic Data Table](https://dynamic-data-table-psi.vercel.app)
+---
+
 ## 📍 Objective
 
 To build a **Dynamic Data Table Manager** that allows users to:
